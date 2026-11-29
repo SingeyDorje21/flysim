@@ -20,14 +20,18 @@ export default function App() {
 
   return (
     <>
-      {inFlight && (
-        <CanvasErrorBoundary>
-          <Suspense fallback={null}>
-            <FlightCanvas />
-          </Suspense>
-        </CanvasErrorBoundary>
-      )}
-      <GameUI />
+      {/* The page's one main landmark (screen readers, Lighthouse). Static, so the absolutely
+          positioned screens and canvas still size against the viewport. */}
+      <main className="app-main">
+        {inFlight && (
+          <CanvasErrorBoundary>
+            <Suspense fallback={null}>
+              <FlightCanvas />
+            </Suspense>
+          </CanvasErrorBoundary>
+        )}
+        <GameUI />
+      </main>
       <Analytics />
     </>
   )

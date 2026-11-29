@@ -3,10 +3,99 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FlySim</title>
+    <title>FlySim – Free Browser Flight Simulator</title>
+    <meta
+      name="description"
+      content="FlySim is a free, open-source flight simulator that runs in your browser. Fly five aircraft from a trainer to an A350 and F-22, learn in Flight School and share the sky in multiplayer."
+    />
+    <link rel="canonical" href="https://flysim-seven.vercel.app/" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#0b1220" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="FlySim" />
+    <meta property="og:title" content="FlySim – Free Browser Flight Simulator" />
+    <meta
+      property="og:description"
+      content="Take off, fly a circuit and grease the landing in your browser. Five aircraft, ten airports, Flight School, landing assist and a shared multiplayer sky."
+    />
+    <meta property="og:url" content="https://flysim-seven.vercel.app/" />
+    <meta property="og:image" content="https://flysim-seven.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="FlySim main menu over an island backdrop" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="FlySim – Free Browser Flight Simulator" />
+    <meta
+      name="twitter:description"
+      content="Take off, fly a circuit and grease the landing in your browser. Five aircraft, ten airports and a shared multiplayer sky."
+    />
+    <meta name="twitter:image" content="https://flysim-seven.vercel.app/og-image.jpg" />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": ["VideoGame", "WebApplication"],
+            "@id": "https://flysim-seven.vercel.app/#game",
+            "name": "FlySim",
+            "url": "https://flysim-seven.vercel.app/",
+            "description": "A free, open-source island flight simulator that runs in the browser, with five aircraft, ten airports, Flight School lessons, challenges, autopilot, landing assist and a shared multiplayer sky.",
+            "image": "https://flysim-seven.vercel.app/og-image.jpg",
+            "screenshot": "https://flysim-seven.vercel.app/og-image.jpg",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser with WebGL)",
+            "genre": ["Flight simulator", "Simulation"],
+            "gamePlatform": "Web browser",
+            "playMode": ["SinglePlayer", "MultiPlayer"],
+            "numberOfPlayers": { "@type": "QuantitativeValue", "minValue": 1, "maxValue": 24 },
+            "inLanguage": "en",
+            "isAccessibleForFree": true,
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+            "license": "https://opensource.org/licenses/MIT",
+            "sameAs": ["https://github.com/SingeyDorje21/flysim"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://flysim-seven.vercel.app/#website",
+            "name": "FlySim",
+            "url": "https://flysim-seven.vercel.app/"
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root">
+      <!-- Shown until the game loads; React replaces everything inside #root on first render. -->
+      <main class="boot">
+        <style>
+          .boot { height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+            gap: 0.6rem; padding: 1.5rem; text-align: center; background: #0b1220; color: #e8eef8;
+            font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+          .boot h1 { margin: 0; font-size: 2.4rem; letter-spacing: 0.02em; }
+          .boot p { margin: 0; max-width: 34rem; color: #9fb0c8; line-height: 1.5; }
+          .boot a { color: #4fc3ff; }
+        </style>
+        <h1>FlySim</h1>
+        <p>
+          A free, open-source flight simulator that runs in your browser. Take off, fly a circuit and grease the
+          landing on an island with ten airports.
+        </p>
+        <p>
+          Aircraft: FS-1 Trainer, Airbus A220-300, Airbus A350-900, Bombardier Global 8000 and F-22 Raptor.
+        </p>
+        <p><a href="/guide/">Read the pilot guide</a> · <a href="https://github.com/SingeyDorje21/flysim">Source on GitHub</a></p>
+        <noscript><p>FlySim needs JavaScript and WebGL to run. Turn on JavaScript to play.</p></noscript>
+        <p>Loading the game…</p>
+      </main>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

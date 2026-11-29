@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#0b1220"/>
+  <!-- A220 top-view silhouette from src/components/Hangar.tsx, climbing to the upper right. -->
+  <g transform="translate(32 32) rotate(-35) scale(0.5) translate(-50 -30)">
+    <path fill="#4fc3ff" d="M96 30 C90 27 80 27 70 27 L44 8 L36 8 L46 27 L14 27 L6 20 L4 20 L8 30 L4 40 L6 40 L14 33 L46 33 L36 52 L44 52 L70 33 C80 33 90 33 96 30 Z"/>
+  </g>
+</svg>

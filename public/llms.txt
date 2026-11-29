@@ -1,0 +1,22 @@
+# FlySim
+
+> FlySim is a free, open-source (MIT) island flight simulator that runs in a web browser with no install. Play it at https://flysim-seven.vercel.app/
+
+Key facts:
+
+- Five aircraft: FS-1 Trainer (light single-engine trainer), Airbus A220-300 (narrow-body airliner), Airbus A350-900 (wide-body airliner), Bombardier Global 8000 (business jet) and F-22 Raptor (fighter), each tuned against published figures.
+- One island with ten airports, several with more than one runway, plus a minimap and a full world map.
+- Modes: Free Flight; Take-off Challenge, Landing Challenge and Ring Course; Flight School lessons for take-off, landing and a full circuit with a live coach.
+- Autopilot (speed, heading, altitude and vertical-speed holds) and a landing assist (key 0) that flies the 3-degree approach down to 100 ft, then hands over for the flare.
+- Multiplayer: one shared sky for up to 24 pilots. Score is flying time multiplied by a grade earned from clean take-offs and soft landings; a crash or mid-air collision resets it.
+- Flown with the keyboard (W/S pitch, A/D roll, Q/E rudder, R/F throttle). Needs a desktop browser with WebGL. Built with React, Three.js and TypeScript.
+
+## Docs
+
+- [Pilot guide](https://flysim-seven.vercel.app/guide/): features, aircraft, modes, controls, first flight, multiplayer scoring and FAQ
+- [README](https://github.com/SingeyDorje21/flysim/blob/main/README.md): features, quick start, controls and multiplayer details
+- [Contributing](https://github.com/SingeyDorje21/flysim/blob/main/CONTRIBUTING.md): how to report bugs and send changes
+
+## Optional
+
+- [Source code on GitHub](https://github.com/SingeyDorje21/flysim)

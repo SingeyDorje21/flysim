@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+
+# AI crawlers are allowed on purpose so FlySim can be found and cited.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://flysim-seven.vercel.app/sitemap.xml
