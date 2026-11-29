@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FlySim Pilot Guide – Controls, Aircraft and FAQ</title>
+    <meta
+      name="description"
+      content="How to play FlySim, the free browser flight simulator: aircraft, game modes, keyboard controls, your first take-off and landing, multiplayer scoring and answers to common questions."
+    />
+    <link rel="canonical" href="https://flysim-seven.vercel.app/guide/" />
+    <meta name="robots" content="index,follow,max-image-preview:large" />
+    <meta name="theme-color" content="#0b1220" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="FlySim" />
+    <meta property="og:title" content="FlySim Pilot Guide – Controls, Aircraft and FAQ" />
+    <meta
+      property="og:description"
+      content="Aircraft, game modes, keyboard controls, your first flight and multiplayer scoring for FlySim, the free browser flight simulator."
+    />
+    <meta property="og:url" content="https://flysim-seven.vercel.app/guide/" />
+    <meta property="og:image" content="https://flysim-seven.vercel.app/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "FlySim", "item": "https://flysim-seven.vercel.app/" },
+              { "@type": "ListItem", "position": 2, "name": "Pilot guide", "item": "https://flysim-seven.vercel.app/guide/" }
+            ]
+          },
+          {
+            "@type": "HowTo",
+            "name": "How to take off in FlySim",
+            "description": "Your first flight in FlySim, from the runway to a turn in the air.",
+            "tool": [{ "@type": "HowToTool", "name": "A keyboard" }],
+            "step": [
+              { "@type": "HowToStep", "position": 1, "name": "Power up", "text": "Hold R to push the throttle to 100%. The engine takes a second or two to spool up." },
+              { "@type": "HowToStep", "position": 2, "name": "Roll straight", "text": "Steer on the runway with the rudder, Q and E, to stay on the centreline." },
+              { "@type": "HowToStep", "position": 3, "name": "Rotate", "text": "At about 55 kt, hold S gently to lift the nose about 8 degrees. The aircraft will fly itself off the ground." },
+              { "@type": "HowToStep", "position": 4, "name": "Climb", "text": "Keep the nose 5 to 10 degrees up at around 70 kt. Use trim (. and ,) so you do not have to hold the stick." },
+              { "@type": "HowToStep", "position": 5, "name": "Turn", "text": "Bank with A and D, then add a little back pressure with S to keep the nose from dropping. Level the wings to stop turning." }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is FlySim free?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. FlySim is free to play, has no ads or purchases, and its source code is open under the MIT licence." }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to install anything to play FlySim?",
+                "acceptedAnswer": { "@type": "Answer", "text": "No. FlySim runs in your web browser. Open the site and choose a mode on the main menu." }
+              },
+              {
+                "@type": "Question",
+                "name": "Which browsers and devices does FlySim support?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Any modern desktop browser with WebGL, such as Chrome, Edge, Firefox or Safari. FlySim is flown with a keyboard, so it is made for computers rather than phones." }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I use a joystick or gamepad?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Not yet. FlySim is flown with the keyboard: W and S for pitch, A and D for roll, Q and E for rudder and R and F for throttle." }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I land in FlySim?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Line up with the runway early, set flaps and slow to about 65 kt. Descend at about 500 ft per minute towards the touchdown markers, then cut the power and gently raise the nose to flare just above the runway. Hold B to brake once you are down." }
+              },
+              {
+                "@type": "Question",
+                "name": "What does the landing assist do?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Press 0 near a runway and the landing assist flies the approach and the 3-degree glide path down to 100 ft, then hands over to you for the flare. It goes around if the approach becomes unstable. Press 0 again to cancel." }
+              },
+              {
+                "@type": "Question",
+                "name": "How does FlySim multiplayer work?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Choose Multiplayer on the main menu, enter a pilot name, pick an aircraft, airport and runway, then join the sky. Everyone online shares one world, up to 24 pilots. Your score is flying time multiplied by a grade earned from clean take-offs and soft landings, and a crash or mid-air collision resets it." }
+              },
+              {
+                "@type": "Question",
+                "name": "Is FlySim open source?",
+                "acceptedAnswer": { "@type": "Answer", "text": "Yes. The full source is on GitHub under the MIT licence, and bug reports and pull requests are welcome." }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <style>
+      :root { color-scheme: dark; }
+      * { box-sizing: border-box; }
+      body { margin: 0; background: #0b1220; color: #e8eef8; line-height: 1.6;
+        font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; }
+      header, main, footer { max-width: 52rem; margin: 0 auto; padding: 0 1.25rem; }
+      header { padding-top: 2.5rem; }
+      h1 { font-size: 2.2rem; margin: 0 0 0.25rem; }
+      h2 { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid rgba(160, 200, 255, 0.18); }
+      h3 { margin-bottom: 0.25rem; }
+      p, li, td, th, dd { color: #c9d5e6; }
+      a { color: #4fc3ff; }
+      .lead { font-size: 1.15rem; color: #9fb0c8; margin-top: 0; }
+      .play { display: inline-block; margin: 1rem 0; padding: 0.7rem 1.4rem; border-radius: 10px; background: #1fa6ef;
+        color: #04121d; font-weight: 700; text-decoration: none; }
+      .play:hover, .play:focus-visible { background: #4fc3ff; }
+      nav ul { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; padding: 0; list-style: none; }
+      table { width: 100%; border-collapse: collapse; margin: 0.5rem 0 1rem; }
+      th, td { text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid rgba(160, 200, 255, 0.12); vertical-align: top; }
+      th { color: #e8eef8; font-weight: 600; }
+      kbd { font-family: 'Cascadia Mono', Consolas, ui-monospace, monospace; background: #121c2e; border: 1px solid rgba(160, 200, 255, 0.25);
+        border-radius: 4px; padding: 0 0.3rem; color: #e8eef8; }
+      dt { font-weight: 600; margin-top: 1rem; color: #e8eef8; }
+      dd { margin: 0.25rem 0 0; }
+      footer { padding-top: 2rem; padding-bottom: 3rem; color: #9fb0c8; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>FlySim pilot guide</h1>
+      <p class="lead">
+        FlySim is a free, open-source flight simulator that runs in your browser. Take off, fly a circuit and grease
+        the landing on an island with ten airports, from a light trainer to an A350.
+      </p>
+      <a class="play" href="/">Play FlySim now</a>
+      <nav aria-label="On this page">
+        <ul>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#aircraft">Aircraft</a></li>
+          <li><a href="#modes">Game modes</a></li>
+          <li><a href="#controls">Controls</a></li>
+          <li><a href="#first-flight">Your first flight</a></li>
+          <li><a href="#landing">Landing</a></li>
+          <li><a href="#multiplayer">Multiplayer</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="features">
+        <h2>Features</h2>
+        <ul>
+          <li><strong>Flight physics:</strong> lift, drag, thrust and ground handling for each aircraft, including landing on open ground.</li>
+          <li><strong>Five aircraft</strong>, each tuned against published figures.</li>
+          <li><strong>Airports and maps:</strong> ten airports, several with more than one runway, a minimap and a full world map.</li>
+          <li><strong>Autopilot:</strong> speed, heading, altitude and vertical-speed holds.</li>
+          <li><strong>Landing assist:</strong> flies the approach and the 3-degree glide path down to 100 ft, then hands over for the flare.</li>
+          <li><strong>Landing coach:</strong> tips during the approach, and every touchdown is graded.</li>
+          <li><strong>Flight School:</strong> guided take-off, landing and full-circuit lessons.</li>
+          <li><strong>Challenges:</strong> take-off, landing and ring courses, with best scores kept in your pilot log.</li>
+          <li><strong>Time of day:</strong> morning, noon or evening light.</li>
+          <li><strong>Multiplayer:</strong> one shared sky for everyone online, with mid-air collisions and a graded score.</li>
+        </ul>
+      </section>
+
+      <section id="aircraft">
+        <h2>Aircraft</h2>
+        <table>
+          <thead><tr><th scope="col">Aircraft</th><th scope="col">Type</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">FS-1 Trainer</th><td>Light single-engine trainer. The easiest aircraft to learn on.</td></tr>
+            <tr><th scope="row">Airbus A220-300</th><td>Narrow-body twin-engine airliner.</td></tr>
+            <tr><th scope="row">Airbus A350-900</th><td>Wide-body long-haul airliner.</td></tr>
+            <tr><th scope="row">Bombardier Global 8000</th><td>Ultra-long-range business jet.</td></tr>
+            <tr><th scope="row">F-22 Raptor</th><td>Fifth-generation air superiority fighter. The afterburner lights automatically at full throttle.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="modes">
+        <h2>Game modes</h2>
+        <h3>Free Flight</h3>
+        <p>Start on your chosen runway with the engine idling. Take off, explore the island and land wherever you dare. No time limit.</p>
+        <h3>Take-off Challenge</h3>
+        <p>Line up on your chosen runway with take-off flaps. Apply full power, rotate at the aircraft's rotation speed and climb to 500 ft above the ground.</p>
+        <h3>Landing Challenge</h3>
+        <p>You are on a 3-degree final approach, 2 miles out. Land on the runway, ideally near the aiming point, and stop on the paved surface.</p>
+        <h3>Ring Course</h3>
+        <p>Start airborne south of the airport and fly through each ring in order. The next ring is highlighted. Fastest time wins.</p>
+        <h3>Flight School</h3>
+        <p>
+          Take-off, Landing and Circuit lessons with a coach that tells you what to do next, which keys to press and
+          the target band for speed, pitch or height. The Circuit Lesson is the full flight: take off, fly the
+          crosswind, downwind and base legs around the airport, then land on the same runway.
+        </p>
+      </section>
+
+      <section id="controls">
+        <h2>Controls</h2>
+        <table>
+          <caption hidden>Keyboard controls</caption>
+          <thead><tr><th scope="col">Action</th><th scope="col">Keys</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Pitch down / up</th><td><kbd>W</kbd> / <kbd>S</kbd> or <kbd>↑</kbd> / <kbd>↓</kbd></td></tr>
+            <tr><th scope="row">Roll left / right</th><td><kbd>A</kbd> / <kbd>D</kbd> or <kbd>←</kbd> / <kbd>→</kbd></td></tr>
+            <tr><th scope="row">Rudder left / right</th><td><kbd>Q</kbd> / <kbd>E</kbd></td></tr>
+            <tr><th scope="row">Throttle up / down</th><td><kbd>R</kbd> / <kbd>F</kbd>, <kbd>PgUp</kbd> / <kbd>PgDn</kbd> or <kbd>=</kbd> / <kbd>-</kbd></td></tr>
+            <tr><th scope="row">Flaps extend / retract</th><td><kbd>X</kbd> or <kbd>]</kbd> / <kbd>Z</kbd> or <kbd>[</kbd></td></tr>
+            <tr><th scope="row">Elevator trim nose up / down</th><td><kbd>.</kbd> / <kbd>,</kbd></td></tr>
+            <tr><th scope="row">Brakes (hold)</th><td><kbd>B</kbd> or <kbd>Space</kbd></td></tr>
+            <tr><th scope="row">Landing gear</th><td><kbd>G</kbd></td></tr>
+            <tr><th scope="row">Speed brake</th><td><kbd>V</kbd></td></tr>
+            <tr><th scope="row">Reverse thrust (hold, on the ground)</th><td><kbd>Y</kbd></td></tr>
+            <tr><th scope="row">Landing assist</th><td><kbd>0</kbd></td></tr>
+            <tr><th scope="row">Camera: cycle / chase, cockpit, free</th><td><kbd>C</kbd> / <kbd>1</kbd>, <kbd>2</kbd>, <kbd>3</kbd></td></tr>
+            <tr><th scope="row">Toggle HUD / instruments</th><td><kbd>H</kbd> / <kbd>I</kbd></td></tr>
+            <tr><th scope="row">World map</th><td><kbd>M</kbd></td></tr>
+            <tr><th scope="row">Multiplayer scoreboard (hold)</th><td><kbd>Tab</kbd></td></tr>
+            <tr><th scope="row">Pause</th><td><kbd>Esc</kbd> or <kbd>P</kbd></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="first-flight">
+        <h2>Your first flight</h2>
+        <p>New pilots: start in Flight School on the main menu with the FS-1 Trainer. On your own, a take-off goes like this:</p>
+        <ol>
+          <li><strong>Power up.</strong> Hold <kbd>R</kbd> to push the throttle to 100%. The engine takes a second or two to spool up.</li>
+          <li><strong>Roll straight.</strong> Steer on the runway with the rudder, <kbd>Q</kbd> / <kbd>E</kbd>, to stay on the centreline.</li>
+          <li><strong>Rotate.</strong> At about 55 kt, hold <kbd>S</kbd> gently to lift the nose about 8 degrees. The aircraft will fly itself off the ground.</li>
+          <li><strong>Climb.</strong> Keep the nose 5 to 10 degrees up at around 70 kt. Use trim (<kbd>.</kbd> / <kbd>,</kbd>) so you do not have to hold the stick.</li>
+          <li><strong>Turn.</strong> Bank with <kbd>A</kbd> / <kbd>D</kbd>, then add a little back pressure with <kbd>S</kbd> to keep the nose from dropping. Level the wings to stop turning.</li>
+        </ol>
+        <h3>What keeps you in the air</h3>
+        <ul>
+          <li><strong>Speed makes lift.</strong> Below about 52 kt with flaps up, the trainer's wing stalls. A horn sounds first. To recover, lower the nose and add power.</li>
+          <li><strong>Pitch sets speed, power sets climb.</strong> Nose down to gain speed, nose up to slow down. More throttle at the same speed means a climb, less means a descent.</li>
+          <li><strong>Flaps</strong> add lift and drag, so you can fly slower for take-off and landing.</li>
+        </ul>
+      </section>
+
+      <section id="landing">
+        <h2>Landing</h2>
+        <ol>
+          <li>Line up with the runway early, set flaps, and slow to about 65 kt.</li>
+          <li>Aim for a steady descent of about 500 ft/min towards the white touchdown markers. Two scales show your offset from the centreline and the 3-degree glide path.</li>
+          <li>Just above the runway, cut the power (<kbd>F</kbd>) and gently raise the nose to flare.</li>
+          <li>Touch down softly, then hold <kbd>B</kbd> to brake to a stop. A hard landing costs points and a very hard one breaks the gear.</li>
+        </ol>
+        <p>Not there yet? Press <kbd>0</kbd> near a runway and the landing assist flies the approach down to 100 ft, then hands over for the flare.</p>
+      </section>
+
+      <section id="multiplayer">
+        <h2>Multiplayer</h2>
+        <p>
+          Choose <strong>Multiplayer</strong> on the main menu, enter a pilot name, pick an aircraft, then an airport
+          and runway on the map. <strong>Join the sky</strong> puts you on that runway. There are no rooms or codes:
+          everyone online shares one world, up to 24 pilots.
+        </p>
+        <ul>
+          <li><strong>Score:</strong> flying time × a multiplier. The multiplier starts at ×1.0 and stays between ×0.5 and ×5.</li>
+          <li><strong>Take-offs:</strong> a clean take-off (wings level, no over-rotation) adds up to +0.25 once you have been airborne 10 s.</li>
+          <li><strong>Landings:</strong> after a flight of at least 30 s, a soft landing adds up to +0.5. Under 1 m/s sink is a "Butter landing"; a hard one costs 0.25.</li>
+          <li><strong>Crashes and collisions:</strong> any crash resets your score. If two aircraft touch, both crash. You get 3 seconds of immunity after joining or respawning.</li>
+        </ul>
+      </section>
+
+      <section id="faq">
+        <h2>Frequently asked questions</h2>
+        <dl>
+          <dt>Is FlySim free?</dt>
+          <dd>Yes. FlySim is free to play, has no ads or purchases, and its source code is open under the MIT licence.</dd>
+          <dt>Do I need to install anything to play FlySim?</dt>
+          <dd>No. FlySim runs in your web browser. Open the site and choose a mode on the main menu.</dd>
+          <dt>Which browsers and devices does FlySim support?</dt>
+          <dd>Any modern desktop browser with WebGL, such as Chrome, Edge, Firefox or Safari. FlySim is flown with a keyboard, so it is made for computers rather than phones.</dd>
+          <dt>Can I use a joystick or gamepad?</dt>
+          <dd>Not yet. FlySim is flown with the keyboard: W and S for pitch, A and D for roll, Q and E for rudder and R and F for throttle.</dd>
+          <dt>How do I land in FlySim?</dt>
+          <dd>Line up with the runway early, set flaps and slow to about 65 kt. Descend at about 500 ft per minute towards the touchdown markers, then cut the power and gently raise the nose to flare just above the runway. Hold B to brake once you are down.</dd>
+          <dt>What does the landing assist do?</dt>
+          <dd>Press 0 near a runway and the landing assist flies the approach and the 3-degree glide path down to 100 ft, then hands over to you for the flare. It goes around if the approach becomes unstable. Press 0 again to cancel.</dd>
+          <dt>How does FlySim multiplayer work?</dt>
+          <dd>Choose Multiplayer on the main menu, enter a pilot name, pick an aircraft, airport and runway, then join the sky. Everyone online shares one world, up to 24 pilots. Your score is flying time multiplied by a grade earned from clean take-offs and soft landings, and a crash or mid-air collision resets it.</dd>
+          <dt>Is FlySim open source?</dt>
+          <dd>Yes. The full source is on <a href="https://github.com/SingeyDorje21/flysim">GitHub</a> under the MIT licence, and bug reports and pull requests are welcome.</dd>
+        </dl>
+      </section>
+    </main>
+
+    <footer>
+      <a class="play" href="/">Play FlySim now</a>
+      <p>FlySim is open source under the MIT licence. <a href="https://github.com/SingeyDorje21/flysim">Source on GitHub</a>.</p>
+    </footer>
+  </body>
+</html>

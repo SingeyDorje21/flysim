@@ -193,6 +193,10 @@ export function MainMenu() {
                 {a.label}
               </button>
             ))}
+            {/* Plain link to the static pilot guide (public/guide/), so crawlers and players can reach it. */}
+            <a className="btn ghost" href="/guide/">
+              Guide
+            </a>
           </div>
         </div>
         <div className="menu-side">

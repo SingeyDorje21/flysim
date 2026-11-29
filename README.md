@@ -6,6 +6,8 @@
 
 Take off, fly a circuit and grease the landing, from a light trainer to an A350.
 
+**[▶ Play online](https://flysim-seven.vercel.app/)** · **[Pilot guide](https://flysim-seven.vercel.app/guide/)**
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![React 19](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white)](https://react.dev)
@@ -27,7 +29,7 @@ Take off, fly a circuit and grease the landing, from a light trainer to an A350.
 - **Flight School:** guided take-off, landing and full-circuit lessons
 - **Challenges:** take-off, landing and ring courses, with best scores kept in your pilot log
 - **Time of day:** morning, noon or evening light
-- **Multiplayer:** share a room code and fly the island together, with mid-air collisions and an airborne-time leaderboard
+- **Multiplayer:** one shared sky for everyone online, with mid-air collisions and a graded score
 
 ## Quick start
 
@@ -60,7 +62,7 @@ Then open the local URL Vite prints (usually http://localhost:5173).
 | Camera: chase / cockpit / free | `1` / `2` / `3` (`C` cycles)             |
 | Toggle HUD / instruments       | `H` / `I`                                |
 | World map                      | `M`                                      |
-| Multiplayer leaderboard        | `L` (in a room)                          |
+| Multiplayer scoreboard         | `Tab` (hold, in multiplayer)             |
 | Pause                          | `Esc` or `P`                             |
 
 The full list is also on the **Controls** screen in the game.
