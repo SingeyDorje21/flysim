@@ -35,6 +35,12 @@ body,
   font-family: var(--font-ui);
 }
 
+/* <main> wrapper in App.tsx: fills #root like the old fragment did. */
+.app-main {
+  width: 100%;
+  height: 100%;
+}
+
 button,
 input,
 select {
