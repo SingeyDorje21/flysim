@@ -103,7 +103,7 @@ describe('crawler files', () => {
   })
 
   it('llms.txt has a title, a summary and links on the canonical origin', () => {
-    expect(llmsTxt).toMatch(/^# FlySim\n\n> /)
+    expect(llmsTxt).toMatch(/^# FlySim\r?\n\r?\n> /) // checkouts may use CRLF (core.autocrlf)
     expect(llmsTxt).toContain(`${ORIGIN}/guide/`)
   })
 })
